@@ -1,3 +1,5 @@
+[English](README.en.md) | **中文**
+
 # GitHub Back to Top
 
 为 GitHub 页面添加「返回顶部」按钮的轻量用户脚本。页面向下滚动一定距离后，按钮将于右下角淡入，点击即可返回页面顶部。
