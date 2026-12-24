@@ -5,8 +5,8 @@
 为 GitHub 页面添加「返回顶部」按钮的轻量用户脚本。页面向下滚动一定距离后，按钮将于右下角淡入，点击即可返回页面顶部。
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.1.0-blue" alt="Version">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
+  <a href="https://greasyfork.org/zh-CN/scripts/587799-github-back-to-top"><img src="https://img.shields.io/badge/version-1.1.0-blue" alt="Version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License"></a>
 </p>
 
 ## 功能特性

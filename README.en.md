@@ -5,8 +5,8 @@
 A lightweight userscript that adds a "Back to Top" button to GitHub pages. After the page has been scrolled down a certain distance, the button fades in at the bottom-right corner; clicking it returns the page to the top.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.1.0-blue" alt="Version">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
+  <a href="https://greasyfork.org/en/scripts/587799-github-back-to-top"><img src="https://img.shields.io/badge/version-1.1.0-blue" alt="Version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License"></a>
 </p>
 
 ## Features
