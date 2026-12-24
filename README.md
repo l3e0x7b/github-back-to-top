@@ -45,4 +45,4 @@
 
 ## 许可
 
-[MIT](https://opensource.org/licenses/MIT) © l3e0x7b
+[MIT](LICENSE) © l3e0x7b

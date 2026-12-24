@@ -45,4 +45,4 @@ A lightweight userscript that adds a "Back to Top" button to GitHub pages. After
 
 ## License
 
-[MIT](https://opensource.org/licenses/MIT) © l3e0x7b
+[MIT](LICENSE) © l3e0x7b
