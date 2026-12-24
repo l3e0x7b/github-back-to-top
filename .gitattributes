@@ -1,0 +1,11 @@
+# Normalize text files to LF in both the repository and the working tree
+* text=auto eol=lf
+
+# Userscript source (github-back-to-top.user.js is plain JavaScript)
+*.js text eol=lf
+
+# Documentation and project metadata
+*.md text eol=lf
+LICENSE text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
